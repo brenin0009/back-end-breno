@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jogo de adivinha</title>
+</head>
+<body>
+    
+<h2>advinhe o numerode (1 a 10)</h2>
+<imput type="number" id="palpite">
+    <button onclick="verificar()">tentar</button> 
+<p id="mensagem" ></p>
+
+<script>
+
+   let numeroSecreto = math.floor(math.random()*10) +1;
+   let tentativas = 0;
+   function verificar(){
+
+    let palpite = Number (document.getElementById("palpite").value);
+    tentativas ++;
+
+    if(palpite=== numeroSecreto){
+      document.getElementById("menagem").innerTest =     
+      "pelo menos uma ne "+ tentativas + "tentativas";
+
+   }else{
+   document.getElementById("mensagem").innerText=
+   " pt mlk brr mn" 
+
+
+
+   }
+
+
+
+
+
+
+ }
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
